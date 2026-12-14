@@ -1,16 +1,42 @@
-## Hi there 👋
+<h1 align="center">Salam 👋 I'm Bader </h1>
 
-<!--
-**bader-JR/bader-JR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Digital Development student at OFPPT in Marrakesh, Morocco — crafting static & interactive web experiences, Python scripts, and 2D/3D visual motion.
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ✨ About Me
+
+- 🎓 Studying **Développement Digital** at **OFPPT** (Marrakesh) — Algorithmique, Python, HTML, CSS, and English
+- 💻 Building responsive websites, flexbox/grid layouts, CSS keyframe animations, inline SVGs, HTML5 Canvas, and Three.js / WebGL scenes
+- 🎨 Creating vector graphics and procedural 4K motion loops alongside visual design work
+- 💬 Ask me about **HTML/CSS, Python basics, static web pages, and front-end visual effects**
+
+---
+
+## 🛠️ Languages & Tools
+
+<p align="left">
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="44" height="44" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="44" height="44" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="44" height="44" />
+  </a>
+  <a href="https://www.python.org/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=python" alt="Python" width="44" height="44" />
+  </a>
+  <a href="https://threejs.org/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=threejs" alt="Three.js" width="44" height="44" />
+  </a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=git" alt="Git" width="44" height="44" />
+  </a>
+  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" width="44" height="44" />
+  </a>
+</p>
